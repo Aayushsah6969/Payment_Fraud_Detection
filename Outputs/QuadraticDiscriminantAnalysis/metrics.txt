@@ -1,0 +1,6 @@
+🔍 QuadraticDiscriminantAnalysis Metrics:
+Accuracy: 0.9834
+Precision: 1.0000
+Recall: 0.9669
+F1 Score: 0.9832
+ROC AUC: 0.9882

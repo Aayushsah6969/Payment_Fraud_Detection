@@ -1,0 +1,6 @@
+🔍 LinearDiscriminantAnalysis Metrics:
+Accuracy: 0.8680
+Precision: 0.7911
+Recall: 1.0000
+F1 Score: 0.8834
+ROC AUC: 0.9543

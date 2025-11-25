@@ -1,0 +1,6 @@
+🔍 SVM Metrics:
+Accuracy: 0.9714
+Precision: 0.9458
+Recall: 1.0000
+F1 Score: 0.9722
+ROC AUC: 1.0000

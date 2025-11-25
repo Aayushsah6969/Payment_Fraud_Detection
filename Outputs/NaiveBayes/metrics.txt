@@ -1,0 +1,6 @@
+🔍 Naive Bayes Metrics:
+Accuracy: 0.9977
+Precision: 1.0000
+Recall: 0.9955
+F1 Score: 0.9977
+ROC AUC: 1.0000

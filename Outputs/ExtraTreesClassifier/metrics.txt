@@ -1,0 +1,6 @@
+🔍 ExtraTreesClassifier Metrics:
+Accuracy: 0.9999
+Precision: 0.9999
+Recall: 1.0000
+F1 Score: 0.9999
+ROC AUC: 1.0000

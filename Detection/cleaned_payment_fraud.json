@@ -1,0 +1,18 @@
+{
+  "initial_shape": [
+    39221,
+    8
+  ],
+  "columns_dropped": [],
+  "rows_dropped_non_fraud": 87,
+  "rows_imputed_fraud": 560,
+  "duplicates_removed": 2869,
+  "imputation_details": {
+    "Category": "fraud_mode: shopping",
+    "isWeekend": "overall_mean: 0.4995"
+  },
+  "final_shape": [
+    36265,
+    8
+  ]
+}
